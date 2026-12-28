@@ -1,3 +1,3 @@
 # Command OS Raspberry Pi 5 Mesa Vulkan Driver
 
-Private draft of the page. Download the files into one folder and open `index.html` in a browser.
+Draft of the driver page: https://adamdmcbride.github.io/Command-OS-Pi5-Driver-Page/
